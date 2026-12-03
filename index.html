@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A fictional document locker for the ISM 3113 DigiDocLocker case.">
+  <title>DigiDocLocker | Demo Workspace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="locker.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Workspace">
+      <button class="brand" type="button" data-page="dashboard">
+        <span class="brand-symbol" aria-hidden="true"><i></i></span>
+        <span>DigiDocLocker<small>Document workspace</small></span>
+      </button>
+      <div class="nav-caption">Workspace</div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <button type="button" class="nav-button help" data-page="guide">Demo guide</button>
+        <span>ISM 3113 <b>·</b> Systems Analysis &amp; Design</span>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="top-title"><button type="button" class="menu-toggle" id="menu-toggle" aria-controls="navigation" aria-expanded="false">Menu</button><span id="current-view"></span></div>
+        <label class="role-label">Demo role
+          <select id="role" aria-label="Demo role">
+            <option value="citizen">Citizen</option>
+            <option value="issuer">Issuer / reviewer</option>
+            <option value="requester">Requester</option>
+          </select>
+        </label>
+      </header>
+      <div class="notice"><div><strong>Class demo.</strong> Use fictional data only. Identity checks and organization connections are simulated.</div></div>
+      <div id="banner" class="banner" role="status" hidden></div>
+      <main id="main-content" tabindex="-1"></main>
+      <noscript><p class="notice">Enable JavaScript to use the DigiDocLocker demo.</p></noscript>
+    </div>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+</body>
+</html>
